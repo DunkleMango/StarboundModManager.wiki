@@ -6,9 +6,10 @@ First of all, let's choose the right landing site.
 
 ## Why StarboundModManager?
 The StarboundModManager is a tool designed to be used by server owners.<br>
-Managing mods by copying renaming and keeping them up to date with your workshop mods takes some time.
-It also may be annoying to get into how the mod system works, when you just want to set up a server and play the game.<br>
-That is exactly what the mod manager does. All you need to keep everything tidy is just a few clicks away.
+It may be annoying to get into how the mod system works, when you just want to set up a server and play the game.<br>
+Managing mods by copying renaming and keeping them up to date with your workshop mods can be a tedious task.
+
+The mod manager takes on those annoying jobs for you. All you need to keep everything tidy is just a few clicks away.
 
 At this point of reading, you would already have set up your server with this tool. 😏
 ## How does it work?
